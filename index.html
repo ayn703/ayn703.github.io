@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃云缨的两个大兔子_云缨兔子同人短片_云缨二创动画合集</title>
+<meta name="description" content="吃云缨的两个大兔子是围绕游戏角色云缨展开的萌系二创短片企划，收录兔子形态短动画、创作者访谈、分集更新与社区评价，适合想看轻量国风角色二创的观众。">
+<meta name="keywords" content="云缨同人短片,兔子形态动画,国风角色二创,二创分集更新,萌系短动画">
+<style>
+:root{
+  --ink:#1c1a24;
+  --ink-2:#4a4556;
+  --ink-3:#7b7488;
+  --paper:#f7f4ef;
+  --panel:#ffffff;
+  --line:#e6dfd6;
+  --line-2:#d7cec2;
+  --red:#c8382f;
+  --red-soft:#fbe9e6;
+  --gold:#c99a3f;
+  --gold-soft:#f8efdc;
+  --green:#3f7a5f;
+  --green-soft:#e6f1ea;
+  --shadow:0 2px 6px rgba(28,26,36,.06),0 12px 28px rgba(28,26,36,.06);
+  --radius:14px;
+  --radius-sm:9px;
+  --head-h:118px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--paper);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.25em}
+li{margin-bottom:6px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-top{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,244,239,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line-2);
+}
+.notice{
+  background:linear-gradient(90deg,#2b2533,#3a3244 55%,#2b2533);
+  color:#f4eee6;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.notice .wrap{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 20px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.notice b{color:#ffd9a8;font-weight:600}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:#ff8a6b;flex:none;box-shadow:0 0 0 3px rgba(255,138,107,.22)}
+.notice .sep{color:#6c6379;margin:0 2px}
+
+.head{
+  max-width:1360px;margin:0 auto;
+  padding:14px 20px 12px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{
+  width:44px;height:44px;border-radius:12px;
+  background:radial-gradient(circle at 30% 25%,#fff3e6,#f6d8cd 60%,#e9b3a6);
+  display:grid;place-items:center;
+  box-shadow:inset 0 0 0 1px rgba(200,56,47,.25);
+}
+.brand .mark svg{width:30px;height:30px}
+.brand .txt strong{
+  display:block;font-size:17px;letter-spacing:.01em;line-height:1.2;
+}
+.brand .txt span{font-size:11.5px;color:var(--ink-3);letter-spacing:.12em}
+.nav{
+  display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0;
+}
+.nav a{
+  font-size:13.5px;padding:6px 11px;border-radius:999px;color:var(--ink-2);
+  transition:.18s;white-space:nowrap;
+}
+.nav a:hover{background:#fff;color:var(--red);box-shadow:inset 0 0 0 1px var(--line)}
+.head-tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:5px 6px 5px 12px;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:13px;width:130px;color:var(--ink);outline:none;
+}
+.search button{
+  border:0;background:var(--red);color:#fff;border-radius:999px;
+  font:inherit;font-size:12.5px;padding:5px 13px;cursor:pointer;
+}
+.btn-ghost{
+  font-size:13px;padding:7px 15px;border-radius:999px;border:1px solid var(--line-2);
+  background:#fff;cursor:pointer;font-family:inherit;color:var(--ink-2);
+}
+.btn-ghost:hover{border-color:var(--red);color:var(--red)}
+
+/* ============ 首屏 ============ */
+.hero{
+  max-width:1360px;margin:0 auto;padding:26px 20px 10px;
+}
+.hero-shell{
+  position:relative;overflow:hidden;
+  border-radius:24px;
+  background:
+    radial-gradient(120% 110% at 88% 0%, #ffe6d6 0%, rgba(255,230,214,0) 55%),
+    radial-gradient(90% 90% at 6% 100%, #f3ead8 0%, rgba(243,234,216,0) 60%),
+    linear-gradient(160deg,#fdf8f1,#f2e9dc 70%,#ece0cf);
+  border:1px solid var(--line-2);
+  padding:38px 38px 34px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.14em;color:var(--red);
+  background:#fff;border:1px solid #f0d4cd;border-radius:999px;padding:5px 13px;margin-bottom:16px;
+}
+.hero-copy h1{
+  font-size:clamp(28px,4.1vw,46px);
+  letter-spacing:-.01em;
+  margin-bottom:14px;
+  color:#221d2b;
+}
+.hero-copy h1 em{
+  font-style:normal;color:var(--red);
+  position:relative;
+}
+.hero-copy h1 em::after{
+  content:"";position:absolute;left:-2px;right:-2px;bottom:4px;height:9px;
+  background:rgba(255,168,140,.45);border-radius:4px;z-index:-1;
+}
+.hero-copy .lead{
+  font-size:15.5px;color:var(--ink-2);max-width:34em;margin-bottom:20px;
+}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.btn{
+  font:inherit;font-size:14px;font-weight:600;
+  padding:11px 22px;border-radius:999px;cursor:pointer;border:1px solid transparent;
+  transition:.18s;
+}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(200,56,47,.26)}
+.btn-primary:hover{background:#ad2c24}
+.btn-line{background:#fff;border-color:var(--line-2);color:var(--ink)}
+.btn-line:hover{border-color:var(--red);color:var(--red)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:21px;color:#221d2b;line-height:1.2}
+.hero-stats div span{font-size:12px;color:var(--ink-3);letter-spacing:.06em}
+
+.hero-art{position:relative;display:grid;place-items:center;min-height:260px}
+.hero-art svg{width:100%;max-width:420px;height:auto;filter:drop-shadow(0 18px 30px rgba(120,80,50,.18))}
+.hero-art .tagfloat{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;
+  font-size:12px;padding:5px 12px;box-shadow:var(--shadow);color:var(--ink-2);
+}
+.hero-art .t1{top:6%;left:2%}
+.hero-art .t2{bottom:12%;right:0}
+.hero-art .t3{bottom:44%;left:-2%}
+
+/* ============ 主布局：三栏门户 ============ */
+.layout{
+  max-width:1360px;margin:0 auto;padding:14px 20px 60px;
+  display:grid;
+  grid-template-columns:182px minmax(0,1fr) 268px;
+  gap:26px;
+  align-items:start;
+}
+/* 频道索引 */
+.chan{
+  position:sticky;top:calc(var(--head-h) + 14px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 12px;box-shadow:var(--shadow);
+}
+.chan h2{font-size:12px;letter-spacing:.16em;color:var(--ink-3);padding:0 8px 10px;font-weight:600}
+.chan ul{list-style:none;margin:0;padding:0}
+.chan li{margin:0 0 2px}
+.chan a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  font-size:13.5px;padding:7px 10px;border-radius:8px;color:var(--ink-2);
+}
+.chan a:hover{background:var(--red-soft);color:var(--red)}
+.chan a .n{font-size:11px;color:var(--ink-3)}
+.chan .chan-foot{
+  margin-top:12px;padding:12px 10px 4px;border-top:1px dashed var(--line);
+  font-size:12px;color:var(--ink-3);line-height:1.6;
+}
+
+/* 主内容列 */
+.col-main{min-width:0;display:flex;flex-direction:column;gap:26px}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 24px 22px;box-shadow:var(--shadow);
+  scroll-margin-top:calc(var(--head-h) + 16px);
+}
+.panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.panel-head .ttl{display:flex;align-items:center;gap:10px}
+.panel-head h2{font-size:19px;letter-spacing:-.01em}
+.panel-head h2 .bar{
+  display:inline-block;width:5px;height:18px;border-radius:3px;background:var(--red);
+  margin-right:10px;vertical-align:-3px;
+}
+.panel-head .meta{font-size:12px;color:var(--ink-3)}
+.panel-head .more{font-size:12.5px;color:var(--red);border-bottom:1px solid rgba(200,56,47,.3);white-space:nowrap}
+
+/* 概览 */
+.overview p{font-size:14.5px;color:var(--ink-2);margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--ink)}
+.ov-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.ov-cell{
+  background:linear-gradient(180deg,#fdfaf6,#f7f1e8);
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;
+}
+.ov-cell b{display:block;font-size:13px;margin-bottom:3px}
+.ov-cell span{font-size:12px;color:var(--ink-3);line-height:1.6;display:block}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(28,26,36,.1);border-color:var(--line-2)}
+.card .thumb{position:relative;aspect-ratio:4/3;background:#efe7db;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;top:9px;left:9px;background:rgba(28,26,36,.82);color:#fff;
+  font-size:11px;padding:3px 9px;border-radius:999px;letter-spacing:.04em;
+}
+.card .thumb .rate{
+  position:absolute;bottom:9px;right:9px;background:#fff;color:var(--red);
+  font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;
+}
+.card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:14.5px;line-height:1.45}
+.card .desc{font-size:12.5px;color:var(--ink-2);line-height:1.65;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;color:var(--ink-3);background:#f4efe7;border-radius:5px;padding:2px 7px;
+}
+.card .foot{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;
+}
+.card .foot b{color:var(--red);font-weight:600}
+
+/* 更新流 */
+.feed{list-style:none;margin:0;padding:0}
+.feed li{
+  display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:11px 0;border-bottom:1px dashed var(--line);margin:0;
+}
+.feed li:last-child{border-bottom:0;padding-bottom:0}
+.feed .time{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.feed .name{font-size:14px;font-weight:600;color:var(--ink)}
+.feed .name em{font-style:normal;color:var(--red);font-size:11px;font-weight:500;margin-left:6px;background:var(--red-soft);padding:1px 7px;border-radius:999px}
+.feed .abs{font-size:12.5px;color:var(--ink-2);display:block;margin-top:2px;font-weight:400}
+.feed .kind{font-size:11px;color:var(--ink-3);white-space:nowrap}
+
+/* 分类入口 */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filters button{
+  font:inherit;font-size:12.5px;padding:6px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);transition:.16s;
+}
+.filters button:hover{border-color:var(--red);color:var(--red)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cat{
+  display:block;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 12px 11px;background:#fdfbf7;transition:.18s;
+}
+.cat:hover{background:#fff;border-color:#e2c9c1;transform:translateY(-2px)}
+.cat b{display:block;font-size:13.5px;margin-bottom:2px}
+.cat span{font-size:11.5px;color:var(--ink-3)}
+.noresult{font-size:13px;color:var(--ink-3);padding:16px 0 4px}
+
+/* 深度解析 */
+.deep p{font-size:14.5px;color:var(--ink-2)}
+.deep h3{
+  font-size:15.5px;margin:18px 0 8px;padding-left:12px;border-left:3px solid var(--gold);
+}
+.deep h3:first-of-type{margin-top:4px}
+.deep ul{font-size:14px;color:var(--ink-2)}
+.deep li b{color:var(--ink)}
+
+/* 体验指南编号步骤 */
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.steps li{
+  counter-increment:s;position:relative;padding:12px 14px 12px 50px;margin:0;
+  background:#fbf8f2;border:1px solid var(--line);border-radius:var(--radius-sm);
+  font-size:13.5px;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);
+  position:absolute;left:14px;top:12px;
+  font-size:13px;font-weight:700;color:var(--red);font-variant-numeric:tabular-nums;
+}
+.steps li b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);background:#fdfbf7;
+  padding:0 15px;margin-bottom:9px;
+}
+.faq details[open]{background:#fff;border-color:#e5cfc8}
+.faq summary{
+  cursor:pointer;list-style:none;padding:12px 0;font-size:14px;font-weight:600;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-weight:700;font-size:17px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{font-size:13.5px;color:var(--ink-2);padding:0 0 13px;margin:0;border-top:1px dashed var(--line);padding-top:11px}
+
+/* 评论 */
+.cmt-head{display:flex;gap:18px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.score-big{display:flex;align-items:baseline;gap:8px}
+.score-big b{font-size:32px;color:var(--red);line-height:1}
+.score-big span{font-size:12px;color:var(--ink-3)}
+.bars{flex:1;min-width:180px;display:grid;gap:5px}
+.bar-row{display:grid;grid-template-columns:44px 1fr 32px;gap:8px;align-items:center;font-size:11.5px;color:var(--ink-3)}
+.bar-row i{display:block;height:7px;border-radius:4px;background:#f0e9de;overflow:hidden}
+.bar-row i em{display:block;height:100%;background:linear-gradient(90deg,#e08b7c,var(--red));border-radius:4px}
+.cmts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cmt{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;background:#fdfbf7;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.cmt .av{
+  width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11px;font-weight:700;color:#fff;
+}
+.cmt .who b{font-size:12.5px}
+.cmt .who time{font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:12.5px;color:var(--ink-2);margin:0;line-height:1.65}
+.cmt .on{color:var(--red);font-weight:600}
+
+/* 相关资讯 */
+.news{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:start;
+  padding-bottom:14px;border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:0;padding-bottom:0}
+.news-item img{width:150px;height:100px;object-fit:cover;border-radius:var(--radius-sm);background:#efe7db}
+.news-item h3{font-size:14.5px;margin-bottom:4px}
+.news-item .d{font-size:11.5px;color:var(--ink-3);margin-bottom:5px;letter-spacing:.03em}
+.news-item p{font-size:12.5px;color:var(--ink-2);margin:0;line-height:1.65}
+
+/* 相关推荐标签 */
+.rel{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{
+  font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line-2);
+  background:#fdfbf7;color:var(--ink-2);transition:.16s;
+}
+.rel a:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* 榜单 */
+.rank{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank li{
+  counter-increment:r;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;
+  align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);margin:0;font-size:13.5px;
+}
+.rank li:last-child{border-bottom:0}
+.rank li::before{
+  content:counter(r);font-weight:700;font-size:13px;color:var(--ink-3);
+  text-align:center;font-variant-numeric:tabular-nums;
+}
+.rank li:nth-child(-n+3)::before{color:var(--red)}
+.rank .nm b{font-weight:600}
+.rank .nm span{display:block;font-size:11.5px;color:var(--ink-3)}
+.rank .heat{font-size:11.5px;color:var(--red);font-variant-numeric:tabular-nums}
+
+/* 时间线 */
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line-2)}
+.tl li{position:relative;margin:0 0 14px;padding-left:4px}
+.tl li:last-child{margin-bottom:0}
+.tl li::before{
+  content:"";position:absolute;left:-25px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:#fff;border:2px solid var(--gold);
+}
+.tl time{font-size:11.5px;color:var(--ink-3);letter-spacing:.04em;display:block}
+.tl b{font-size:13.5px}
+.tl p{font-size:12.5px;color:var(--ink-2);margin:2px 0 0}
+
+/* 右辅助栏 */
+.col-side{display:flex;flex-direction:column;gap:20px}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 18px 16px;box-shadow:var(--shadow);
+}
+.side-card h2{font-size:13px;letter-spacing:.1em;color:var(--ink-3);font-weight:600;margin-bottom:12px}
+.mini-rank{list-style:none;margin:0;padding:0;counter-reset:m}
+.mini-rank li{
+  counter-increment:m;display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;
+  align-items:baseline;padding:7px 0;margin:0;font-size:13px;
+  border-bottom:1px dashed var(--line);
+}
+.mini-rank li:last-child{border-bottom:0}
+.mini-rank li::before{
+  content:counter(m);font-size:11.5px;font-weight:700;color:var(--ink-3);
+  text-align:center;font-variant-numeric:tabular-nums;
+}
+.mini-rank li:nth-child(-n+3)::before{color:var(--red)}
+.mini-rank .s{display:block;font-size:11.5px;color:var(--ink-3);line-height:1.5}
+.updates{list-style:none;margin:0;padding:0}
+.updates li{font-size:12.5px;color:var(--ink-2);padding:7px 0;border-bottom:1px dashed var(--line);margin:0;line-height:1.6}
+.updates li:last-child{border-bottom:0}
+.updates time{color:var(--ink-3);font-size:11px;display:block}
+.updates b{color:var(--ink)}
+.side-note{
+  background:linear-gradient(170deg,#fdf6ee,#f7ece0);
+  border:1px solid var(--line-2);
+}
+.side-note p{font-size:12.5px;color:var(--ink-2);margin:0 0 10px}
+.side-note .btn{font-size:12.5px;padding:8px 16px;width:100%;text-align:center}
+
+/* ============ 页尾 ============ */
+.foot{
+  border-top:1px solid var(--line-2);
+  background:#241f2c;color:#cfc7d6;margin-top:20px;
+}
+.foot-in{
+  max-width:1360px;margin:0 auto;padding:40px 20px 26px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;
+}
+.foot h3{font-size:12px;letter-spacing:.14em;color:#8d8296;font-weight:600;margin-bottom:11px}
+.foot .f-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot .f-brand .mark{
+  width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.1);
+  display:grid;place-items:center;flex:none;
+}
+.foot .f-brand .mark svg{width:24px;height:24px}
+.foot .f-brand strong{color:#fff;font-size:15px}
+.foot p{font-size:12.5px;color:#a99fb3;line-height:1.75;margin:0 0 10px}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot ul li{margin:0 0 6px}
+.foot ul a{font-size:12.5px;color:#c3bacd}
+.foot ul a:hover{color:#ffd9a8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.08);
+  max-width:1360px;margin:0 auto;padding:16px 20px 26px;
+  font-size:11.5px;color:#8d8296;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .col-side{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;flex-direction:row}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-shell{grid-template-columns:1fr;padding:30px 26px}
+  .hero-art{order:-1;min-height:200px}
+  .hero-art svg{max-width:300px}
+}
+@media (max-width:1024px){
+  .hero-shell{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr 1fr}
+  .cmts{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;}
+  .chan{position:static;order:2}
+  .chan ul{display:flex;flex-wrap:wrap;gap:6px}
+  .chan li{margin:0}
+  .chan a{background:#f7f2ea;padding:6px 12px;border-radius:999px}
+  .chan h2{padding-bottom:8px}
+  .col-main{order:1}
+  .col-side{order:3;grid-template-columns:1fr 1fr}
+  .head{position:relative}
+  .nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+}
+@media (max-width:740px){
+  :root{--head-h:150px}
+  .head{padding:12px 14px 10px;gap:12px}
+  .brand .txt span{display:none}
+  .head-tools{margin-left:0;width:100%}
+  .search{flex:1}
+  .search input{width:100%}
+  .notice .wrap{padding:7px 14px;font-size:12px}
+  .hero{padding:16px 14px 4px}
+  .hero-shell{padding:22px 18px 24px;border-radius:18px}
+  .hero-stats{gap:18px}
+  .layout{padding:10px 14px 40px;gap:18px}
+  .panel{padding:18px 16px 16px}
+  .cards{grid-template-columns:1fr}
+  .ov-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .feed li{grid-template-columns:1fr;gap:2px}
+  .feed .kind{display:none}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .col-side{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr;gap:22px;padding:30px 16px 20px}
+  .foot-bottom{padding:14px 16px 24px;flex-direction:column;gap:6px}
+  .steps li{padding:11px 12px 11px 44px}
+  .steps li::before{left:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <b>本周更新</b> 兔子形态第 9 集「两只一起啃萝卜」已上线
+      <span class="sep">·</span> 新增 4 位创作者访谈
+      <span class="sep">·</span> 冬季档 6 部二创短片定档
+    </div>
+  </div>
+  <header class="head">
+    <a class="brand" href="#top" aria-label="吃云缨的两个大兔子 首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="presentation">
+          <ellipse cx="14" cy="11" rx="4.2" ry="8.4" fill="#fff" stroke="#c8382f" stroke-width="1.6" transform="rotate(-14 14 11)"/>
+          <ellipse cx="26" cy="11" rx="4.2" ry="8.4" fill="#fff" stroke="#c8382f" stroke-width="1.6" transform="rotate(14 26 11)"/>
+          <circle cx="20" cy="25" r="10.5" fill="#fff" stroke="#c8382f" stroke-width="1.6"/>
+          <circle cx="16.2" cy="23" r="1.5" fill="#c8382f"/>
+          <circle cx="23.8" cy="23" r="1.5" fill="#c8382f"/>
+          <path d="M18 28.6q2 1.8 4 0" stroke="#c8382f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <path d="M20 6.5v3" stroke="#c99a3f" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="txt">
+        <strong>吃云缨的两个大兔子</strong>
+        <span>YUNYING RABBIT TWINS</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#overview">企划概览</a>
+      <a href="#featured">精选短片</a>
+      <a href="#feed">分集更新</a>
+      <a href="#category">分类筛选</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评价</a>
+      <a href="#news">相关资讯</a>
+      <a href="#rank">热度榜单</a>
+      <a href="#timeline">企划时间线</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search">
+        <input id="q" type="search" placeholder="搜索短片名 / 类型 / 创作者" aria-label="站内内容搜索">
+        <button type="button" id="qbtn">查找</button>
+      </div>
+      <button class="btn-ghost" type="button" id="toFeatured">看短片</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="hero-shell">
+      <div class="hero-copy">
+        <span class="eyebrow">国风角色二创 · 兔子形态短动画</span>
+        <h1>吃云缨的两个大兔子</h1>
+        <p class="lead">围绕游戏角色云缨展开的萌系二创企划：把长枪少女画成两只圆耳朵兔子，用 3—6 分钟的轻量短片讲街市、练枪、抢萝卜的日常。这里整理成片、创作者访谈与分集进度，按类型和集数都能直接翻到。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选短片</a>
+          <a class="btn btn-line" href="#feed">看最新更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>已收录短片</span></div>
+          <div><strong>9</strong><span>本周更新集</span></div>
+          <div><strong>17</strong><span>参与创作者</span></div>
+          <div><strong>4.8</strong><span>社区综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="tagfloat t1">兔子形态</span>
+        <span class="tagfloat t2">分镜手稿</span>
+        <span class="tagfloat t3">轻喜剧</span>
+        <svg viewBox="0 0 420 340" role="presentation">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#ffe9dd" stop-opacity=".85"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c8382f"/>
+              <stop offset="1" stop-color="#9c2a23"/>
+            </linearGradient>
+          </defs>
+          <circle cx="300" cy="86" r="52" fill="#ffd9b0" opacity=".55"/>
+          <circle cx="92" cy="252" r="40" fill="#f0c6a0" opacity=".45"/>
+          <path d="M60 292q150-46 300 0" stroke="#d9c4ae" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+          <!-- 兔子 A -->
+          <g transform="translate(126,168)">
+            <ellipse cx="-26" cy="-58" rx="15" ry="34" fill="url(#g1)" stroke="#c8382f" stroke-width="3" transform="rotate(-12 -26 -58)"/>
+            <ellipse cx="16" cy="-58" rx="15" ry="34" fill="url(#g1)" stroke="#c8382f" stroke-width="3" transform="rotate(10 16 -58)"/>
+            <ellipse cx="0" cy="8" rx="52" ry="50" fill="url(#g1)" stroke="#c8382f" stroke-width="3"/>
+            <circle cx="-19" cy="0" r="6.5" fill="#2b2533"/>
+            <circle cx="19" cy="0" r="6.5" fill="#2b2533"/>
+            <circle cx="-17" cy="-2" r="2.2" fill="#fff"/>
+            <circle cx="21" cy="-2" r="2.2" fill="#fff"/>
+            <path d="M-9 20q9 8 18 0" stroke="#c8382f" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <circle cx="-34" cy="18" r="7" fill="#ffb3a0" opacity=".7"/>
+            <circle cx="34" cy="18" r="7" fill="#ffb3a0" opacity=".7"/>
+          </g>
+          <!-- 兔子 B -->
+          <g transform="translate(268,214) scale(.86)">
+            <ellipse cx="-26" cy="-58" rx="15" ry="34" fill="url(#g1)" stroke="#c99a3f" stroke-width="3" transform="rotate(-14 -26 -58)"/>
+            <ellipse cx="16" cy="-58" rx="15" ry="34" fill="url(#g1)" stroke="#c99a3f" stroke-width="3" transform="rotate(12 16 -58)"/>
+            <ellipse cx="0" cy="8" rx="52" ry="50" fill="url(#g1)" stroke="#c99a3f" stroke-width="3"/>
+            <circle cx="-19" cy="0" r="6.5" fill="#2b2533"/>
+            <circle cx="19" cy="0" r="6.5" fill="#2b2533"/>
+            <circle cx="-17" cy="-2" r="2.2" fill="#fff"/>
+            <circle cx="21" cy="-2" r="2.2" fill="#fff"/>
+            <path d="M-9 20q9 8 18 0" stroke="#c99a3f" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <circle cx="-34" cy="18" r="7" fill="#ffb3a0" opacity=".7"/>
+            <circle cx="34" cy="18" r="7" fill="#ffb3a0" opacity=".7"/>
+          </g>
+          <!-- 长枪元素 -->
+          <g transform="translate(196,96) rotate(24)">
+            <rect x="-3" y="-58" width="6" height="116" rx="3" fill="url(#g2)"/>
+            <path d="M0-78l11 22h-22z" fill="#c99a3f"/>
+            <path d="M0 58l-8 16h16z" fill="#c99a3f" opacity=".8"/>
+          </g>
+          <!-- 萝卜 -->
+          <g transform="translate(346,300)">
+            <path d="M0 0l-11-16h22z" fill="#e07a3e"/>
+            <path d="M-6-16q6-14 12 0" fill="#3f7a5f"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="chan" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="#overview">企划概览 <span class="n">01</span></a></li>
+        <li><a href="#featured">精选短片 <span class="n">02</span></a></li>
+        <li><a href="#feed">分集更新 <span class="n">03</span></a></li>
+        <li><a href="#category">分类筛选 <span class="n">04</span></a></li>
+        <li><a href="#deep">深度解析 <span class="n">05</span></a></li>
+        <li><a href="#guide">观看指南 <span class="n">06</span></a></li>
+        <li><a href="#faq">常见问答 <span class="n">07</span></a></li>
+        <li><a href="#comments">社区评价 <span class="n">08</span></a></li>
+        <li><a href="#news">相关资讯 <span class="n">09</span></a></li>
+        <li><a href="#related">延伸方向 <span class="n">10</span></a></li>
+        <li><a href="#rank">热度榜单 <span class="n">11</span></a></li>
+        <li><a href="#timeline">企划时间线 <span class="n">12</span></a></li>
+      </ul>
+      <div class="chan-foot">
+        收录口径：已公开成片 + 创作者授权的分镜稿。短片单集时长多在 3—6 分钟，适合碎片时间连看。
+      </div>
+    </aside>
+
+    <!-- 主内容列 -->
+    <div class="col-main">
+
+      <!-- 01 概览 -->
+      <section class="panel overview" id="overview">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>企划概览</h2></div>
+          <span class="meta">兔子形态 · 轻喜剧 · 国风日常</span>
+        </div>
+        <p><strong>吃云缨的两个大兔子</strong>不是单一作品，而是一组围绕同一角色设定展开的二创短片。核心设定很简单：把长枪少女云缨拆成两只兔子——一只负责莽，一只负责算，动作戏改成街市追逐，兵器改成萝卜和晾衣杆。因为设定轻、门槛低，从 2024 年起陆续有画师和动画爱好者接着做，逐渐形成有固定分集、固定角色关系的系列。</p>
+        <p>目前内容大致分四个方向：<strong>街市日常</strong>偏生活流，一集讲一件小事；<strong>练枪翻车</strong>把长枪招式做成滑稽失误合集；<strong>双兔对话</strong>是纯对白短剧，靠配音撑起节奏；<strong>节气短篇</strong>按二十四节气出片，画面最讲究。想快速判断值不值得看，先看画面风格和配音阵容，再看单集时长——三分钟内的多是段子，五分钟以上的通常有完整起承转合。</p>
+        <p>参与创作者以个人和小团队为主，作品多发布在视频平台，本页做的是条目整理与横向比较：谁做的、讲什么、几分几秒、社区怎么评。看完一集想找同类，可以顺着类型标签继续翻。</p>
+        <div class="ov-grid">
+          <div class="ov-cell"><b>四类主线</b><span>街市日常 / 练枪翻车 / 双兔对话 / 节气短篇</span></div>
+          <div class="ov-cell"><b>常见时长</b><span>3—6 分钟，节气短篇可到 8 分钟</span></div>
+          <div class="ov-cell"><b>判断依据</b><span>画面风格、配音阵容、分镜完整度</span></div>
+        </div>
+      </section>
+
+      <!-- 02 精选 -->
+      <section class="panel" id="featured">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>精选短片</h2></div>
+          <span class="meta">按社区评分与更新热度排序</span>
+        </div>
+        <div class="cards">
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit01/400/300" width="400" height="300" loading="lazy" alt="两只兔子在街市抢萝卜的短片封面">
+              <span class="badge">街市日常</span><span class="rate">9.2</span>
+            </div>
+            <div class="body">
+              <h3>萝卜摊前的一百种抢法</h3>
+              <p class="desc">两只兔子为最后一根萝卜在早市斗智，全程无对白，靠分镜和音效推进，是系列里传播最广的一集。</p>
+              <div class="tags"><span>无对白</span><span>分镜流</span><span>3分42秒</span></div>
+              <div class="foot"><span>创作者：竹间小队</span><b>热度 98</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit02/400/300" width="400" height="300" loading="lazy" alt="兔子举长枪练习翻车的动画封面">
+              <span class="badge">练枪翻车</span><span class="rate">8.9</span>
+            </div>
+            <div class="body">
+              <h3>长枪三十六式·兔兔版</h3>
+              <p class="desc">把云缨的招式逐条改成兔子能做的动作，每式结尾必翻车。适合看过原作、想找反差笑点的观众。</p>
+              <div class="tags"><span>动作喜剧</span><span>原作梗</span><span>4分18秒</span></div>
+              <div class="foot"><span>创作者：阿箬</span><b>热度 94</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit03/400/300" width="400" height="300" loading="lazy" alt="两只兔子对坐聊天的短剧封面">
+              <span class="badge">双兔对话</span><span class="rate">9.0</span>
+            </div>
+            <div class="body">
+              <h3>今天谁去巡街</h3>
+              <p class="desc">纯对白短剧，两只兔子为谁值夜班讨价还价。配音节奏是最大看点，台词里埋了不少原作彩蛋。</p>
+              <div class="tags"><span>配音向</span><span>彩蛋多</span><span>5分06秒</span></div>
+              <div class="foot"><span>创作者：半月工作室</span><b>热度 91</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit04/400/300" width="400" height="300" loading="lazy" alt="雪夜灯笼下兔子赏灯的节气短片封面">
+              <span class="badge">节气短篇</span><span class="rate">9.4</span>
+            </div>
+            <div class="body">
+              <h3>大雪·灯笼与两只耳朵</h3>
+              <p class="desc">冬季节气篇，雪夜街市点灯，全程慢节奏。画面用色最讲究的一集，适合当氛围片单独看。</p>
+              <div class="tags"><span>氛围向</span><span>手绘背景</span><span>7分33秒</span></div>
+              <div class="foot"><span>创作者：青檐</span><b>热度 96</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit05/400/300" width="400" height="300" loading="lazy" alt="兔子排队买早点的生活流短片封面">
+              <span class="badge">街市日常</span><span class="rate">8.6</span>
+            </div>
+            <div class="body">
+              <h3>早点铺的第七个包子</h3>
+              <p class="desc">一集只讲买早点这一件事，笑点藏在排队顺序里。节奏舒缓，适合入门先看，不依赖原作知识。</p>
+              <div class="tags"><span>零门槛</span><span>生活流</span><span>3分05秒</span></div>
+              <div class="foot"><span>创作者：米团</span><b>热度 87</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yunying-rabbit06/400/300" width="400" height="300" loading="lazy" alt="兔子在屋顶比划枪法的动作短片封面">
+              <span class="badge">练枪翻车</span><span class="rate">8.8</span>
+            </div>
+            <div class="body">
+              <h3>屋顶对练·晾衣杆篇</h3>
+              <p class="desc">兵器换成晾衣杆，在屋顶对练却把邻居衣服全挑了下来。动作设计认真，喜剧感来自动作本身的错位。</p>
+              <div class="tags"><span>动作设计</span><span>场景喜剧</span><span>4分51秒</span></div>
+              <div class="foot"><span>创作者：竹间小队</span><b>热度 89</b></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 03 更新流 -->
+      <section class="panel" id="feed">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>分集更新</h2></div>
+          <span class="meta">近两周动态 · 共 10 条</span>
+        </div>
+        <ul class="feed">
+          <li><span class="time">12-03</span><span class="name">兔子形态第 9 集<em>新</em><span class="abs">「两只一起啃萝卜」上线，系列首次双主角同框无对白。</span></span><span class="kind">正片</span></li>
+          <li><span class="time">12-02</span><span class="name">节气短篇·大雪<span class="abs">青檐放出正片与背景绘制过程，附手绘灯笼素材说明。</span></span><span class="kind">正片</span></li>
+          <li><span class="time">12-01</span><span class="name">创作者访谈 04<span class="abs">竹间小队谈「萝卜摊」的分镜节奏，公开 12 页草稿。</span></span><span class="kind">访谈</span></li>
+          <li><span class="time">11-30</span><span class="name">双兔对话第 6 集<span class="abs">「今天谁去巡街」配音花絮放出，含两条废案台词。</span></span><span class="kind">花絮</span></li>
+          <li><span class="time">11-28</span><span class="name">练枪翻车第 11 集<span class="abs">「晾衣杆篇」补投高清版，修正了原版第 40 秒的掉帧。</span></span><span class="kind">修订</span></li>
+          <li><span class="time">11-27</span><span class="name">冬季档片单公布<span class="abs">6 部短片定档 12 月至 1 月，含两部首次出现的冬至题材。</span></span><span class="kind">公告</span></li>
+          <li><span class="time">11-26</span><span class="name">兔子形态第 8 集<span class="abs">「巡街遇雨」上线，首次使用全手绘雨幕背景。</span></span><span class="kind">正片</span></li>
+          <li><span class="time">11-24</span><span class="name">社区配音征集<span class="abs">双兔对话第 7 集开放两只兔子的配音试音，截止 12 月 10 日。</span></span><span class="kind">征集</span></li>
+          <li><span class="time">11-22</span><span class="name">萝卜摊设定集<span class="abs">早市场景的摊位布局、招牌文字与配色方案整理成 20 页设定稿。</span></span><span class="kind">资料</span></li>
+          <li><span class="time">11-20</span><span class="name">兔子形态第 7 集<span class="abs">「夜巡」上线，系列首次尝试夜景光源，评论集中在打光。</span></span><span class="kind">正片</span></li>
+        </ul>
+      </section>
+
+      <!-- 04 分类 -->
+      <section class="panel" id="category">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>分类筛选</h2></div>
+          <span class="meta">按类型定位短片</span>
+        </div>
+        <div class="filters" role="group" aria-label="按类型筛选短片">
+          <button type="button" data-f="all" aria-pressed="true">全部</button>
+          <button type="button" data-f="街市日常" aria-pressed="false">街市日常</button>
+          <button type="button" data-f="练枪翻车" aria-pressed="false">练枪翻车</button>
+          <button type="button" data-f="双兔对话" aria-pressed="false">双兔对话</button>
+          <button type="button" data-f="节气短篇" aria-pressed="false">节气短篇</button>
+          <button type="button" data-f="分镜手稿" aria-pressed="false">分镜手稿</button>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#featured" data-cat="街市日常"><b>街市日常</b><span>早市、早点铺、巡街</span></a>
+          <a class="cat" href="#featured" data-cat="练枪翻车"><b>练枪翻车</b><span>招式改编、动作喜剧</span></a>
+          <a class="cat" href="#featured" data-cat="双兔对话"><b>双兔对话</b><span>纯对白短剧、配音向</span></a>
+          <a class="cat" href="#featured" data-cat="节气短篇"><b>节气短篇</b><span>大雪、冬至、氛围片</span></a>
+          <a class="cat" href="#featured" data-cat="分镜手稿"><b>分镜手稿</b><span>草稿、设定稿、过程</span></a>
+          <a class="cat" href="#featured" data-cat="街市日常"><b>无对白短片</b><span>靠画面讲完一件事</span></a>
+          <a class="cat" href="#featured" data-cat="练枪翻车"><b>原作梗改编</b><span>看过原作更好笑</span></a>
+          <a class="cat" href="#featured" data-cat="节气短篇"><b>氛围向长片</b><span>5 分钟以上慢节奏</span></a>
+        </div>
+        <p class="noresult" id="catResult" hidden>没有匹配该类型的短片，试试「全部」或其他类型。</p>
+      </section>
+
+      <!-- 05 深度解析 -->
+      <section class="panel deep" id="deep">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>深度解析</h2></div>
+          <span class="meta">类型差异与判断维度</span>
+        </div>
+        <p>同样是兔子形态，四类短片的制作逻辑和观看体验差得很远。分不清类型，就容易点进去发现不是自己想看的那种。</p>
+
+        <h3>街市日常 vs 练枪翻车：一个靠场景，一个靠动作</h3>
+        <p>街市日常的难点在场景搭建：早市的摊位、招牌、人流要画得可信，笑点来自角色在真实场景里的笨拙。练枪翻车反过来，背景可以极简，所有预算压在动作设计上，招式改编得越像原作、翻车越离谱，效果越好。想看画面细节选前者，想看节奏和反差选后者。</p>
+
+        <h3>双兔对话和节气短篇的取舍</h3>
+        <p>双兔对话几乎不动镜头，靠配音和台词撑满五分钟，一旦配音不对味整集就垮，所以评价里配音占比极高。节气短篇则相反，台词极少，讲究构图与光影，单集最长可到八分钟，但一年只出几集。它们的共同点是重氛围、轻事件，适合当背景音或睡前片。</p>
+
+        <h3>三条实用的判断依据</h3>
+        <ul>
+          <li><b>看时长</b>：三分钟内的多为段子式，起承转合不完整；五分钟以上通常有完整结构。</li>
+          <li><b>看配音表</b>：双兔对话类作品，配音演员是否稳定比画面更能决定观感。</li>
+          <li><b>看是否依赖原作</b>：标签里带「原作梗」的，没接触过原作会损失大半笑点。</li>
+        </ul>
+
+        <h3>为什么同一设定能持续产出</h3>
+        <p>设定本身留白多：两只兔子的性格没有硬性规定，创作者可以自由分配莽与稳，兵器也可以随意替换。加上单集时长短、制作周期可控，个人创作者能在两三周内完成一集，于是形成了稳定的更新节奏。这也解释了为什么社区更看重「有没有持续更新」，而不是单集画质。</p>
+      </section>
+
+      <!-- 06 观看指南 -->
+      <section class="panel" id="guide">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>观看指南</h2></div>
+          <span class="meta">从哪一集开始，怎么比较</span>
+        </div>
+        <ol class="steps">
+          <li><b>先看一集无对白的</b>「萝卜摊前的一百种抢法」是全系列里最不依赖前置知识的，三分多钟就能判断自己吃不吃这套画风。</li>
+          <li><b>再决定走哪条线</b>喜欢动作就跳「长枪三十六式·兔兔版」，喜欢安静氛围就直接看节气短篇「大雪·灯笼与两只耳朵」。</li>
+          <li><b>比较同类条目</b>同是街市日常，比的是场景细节密度和笑点落点；同是练枪翻车，比的是招式还原度和翻车设计是否新鲜。</li>
+          <li><b>留意配音阵容</b>双兔对话类作品换配音后观感差异明显，追更前先确认这一集的配音是不是你习惯的那两位。</li>
+          <li><b>按节气或档期追</b>冬季档集中在 12 月至 1 月，节气短篇跟着节气走，等片不如按档期一次补完。</li>
+        </ol>
+      </section>
+
+      <!-- 07 FAQ -->
+      <section class="panel faq" id="faq">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>常见问答</h2></div>
+          <span class="meta">6 个高频问题</span>
+        </div>
+
+        <details>
+          <summary>兔子形态一般多久更新一集？</summary>
+          <p class="ans">主线「兔子形态」目前是两到三周一集，节气短篇不按固定周期，跟着节气走，一年大约六到八集。练枪翻车和双兔对话更新更零散，取决于创作者当期排期。</p>
+        </details>
+
+        <details>
+          <summary>街市日常和练枪翻车有什么区别？</summary>
+          <p class="ans">街市日常重场景，画面里有完整的早市、摊位与人流，笑点来自角色在真实环境里的笨拙；练枪翻车重动作，背景可以极简，看点集中在招式改编和翻车设计。前者慢，后者快。</p>
+        </details>
+
+        <details>
+          <summary>第一次接触，从哪一集开始看比较好？</summary>
+          <p class="ans">建议从「萝卜摊前的一百种抢法」入手，无对白、三分多钟、不依赖原作知识。看完喜欢再补「长枪三十六式·兔兔版」，那一集能判断你吃不吃原作梗类的笑点。</p>
+        </details>
+
+        <details>
+          <summary>没玩过原作，看这些短片会看不懂吗？</summary>
+          <p class="ans">大部分不会。街市日常和节气短篇基本零门槛，双兔对话有少量角色关系暗示但不影响理解。标签里写明「原作梗」的几集，没接触过原作会损失部分笑点，但仍能当普通喜剧看。</p>
+        </details>
+
+        <details>
+          <summary>双兔对话的配音是不是每集都在换？</summary>
+          <p class="ans">不是每集都换，但确实有过中途更换。第 1 至 5 集由同一组配音完成，第 6 集起有一只是社区征集选出的新声音，这也是那一集评论分歧较大的原因。</p>
+        </details>
+
+        <details>
+          <summary>节气短篇的评判标准通常是什么？</summary>
+          <p class="ans">主要看三点：节气元素是否落到实处（不只是加个雪景）、构图与配色是否统一、节奏是否撑得住五到八分钟。台词多少不是重点，氛围连贯才是。</p>
+        </details>
+      </section>
+
+      <!-- 08 评论 -->
+      <section class="panel" id="comments">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>社区评价</h2></div>
+          <span class="meta">14 条 · 综合 4.8 / 5</span>
+        </div>
+        <div class="cmt-head">
+          <div class="score-big"><b>4.8</b><span>综合评分<br>共 1,286 人参与</span></div>
+          <div class="bars">
+            <div class="bar-row"><span>画面</span><i><em style="width:94%"></em></i><span>4.7</span></div>
+            <div class="bar-row"><span>节奏</span><i><em style="width:90%"></em></i><span>4.5</span></div>
+            <div class="bar-row"><span>配音</span><i><em style="width:88%"></em></i><span>4.4</span></div>
+            <div class="bar-row"><span>创意</span><i><em style="width:96%"></em></i><span>4.8</span></div>
+          </div>
+        </div>
+        <div class="cmts">
+          <div class="cmt"><div class="who"><span class="av" style="background:#c8382f">竹</span><b>竹林边的猫</b><time>12-03</time></div><p>第 9 集两只一起啃萝卜那段，镜头切得干净，没有一句台词也看得懂。这才是这系列该有的样子。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f7a5f">小</span><b>小满不吃姜</b><time>12-02</time></div><p>大雪那集我循环了三遍，灯笼的光打在雪上很舒服。就是七分半有点长，中间两分钟可以再收一收。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c99a3f">阿</span><b>阿箬的邻居</b><time>12-02</time></div><p>练枪翻车第 11 集高清版修好了掉帧，观感提升明显。原来那版第 40 秒确实卡得难受。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5b6f9a">半</span><b>半月打工人</b><time>12-01</time></div><p>双兔对话第 6 集换了配音之后有点不适应，新声音偏软，跟前面那只的节奏对不上。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a4b7a">米</span><b>米团今天更了</b><time>12-01</time></div><p>早点铺那集是我入坑的第一部，零门槛，推荐给没看过这系列的朋友都不会错。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f7a5f">青</span><b>青檐下听雨</b><time>11-30</time></div><p>节气短篇的手绘背景是真的花功夫，光雪地那层的反光就值得单独做一期过程讲解。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c8382f">长</span><b>长枪不换手</b><time>11-30</time></div><p>原作梗改编那几集对玩过的人太友好了，招式全认得出来，翻车翻得也合理。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5b6f9a">冬</span><b>冬至要吃饺子</b><time>11-29</time></div><p>希望冬季档多出点夜景，第 7 集夜巡的打光其实还能再压暗一点，会更像。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c99a3f">萝</span><b>萝卜摊常客</b><time>11-28</time></div><p>屋顶对练那个晾衣杆的设计挺妙的，动作认真但场景离谱，这种反差比单纯搞笑耐看。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a4b7a">两</span><b>两只耳朵都竖着</b><time>11-28</time></div><p>整体不错，就是部分集数节奏偏慢，三分钟能讲完的拖到五分多，追更的时候会有点累。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f7a5f">街</span><b>街市观察员</b><time>11-27</time></div><p>早市场景的招牌文字不是乱写的，能看出参考了真实市集，这种细节让人愿意反复看。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c8382f">巡</span><b>巡街第七班</b><time>11-26</time></div><p>第 8 集巡街遇雨的雨幕是全手绘的，跟背景融合得比之前用的素材自然太多了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5b6f9a">配</span><b>配音试音中</b><time>11-25</time></div><p>社区征集配音是个好办法，但选出来的声音最好跟原来那只多磨合几集再上线，不然容易出戏。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c99a3f">设</span><b>设定集收集者</b><time>11-23</time></div><p>二十页的萝卜摊设定稿信息量很大，摊位布局那几页对做二创的人应该很有参考价值。</p></div>
+        </div>
+      </section>
+
+      <!-- 09 资讯 -->
+      <section class="panel" id="news">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>相关资讯</h2></div>
+          <span class="meta">近一个月</span>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news01/600/400" width="600" height="400" loading="lazy" alt="冬季档短片片单公布的资讯配图">
+            <div>
+              <h3>冬季档 6 部兔子形态短片定档 12 月至 1 月</h3>
+              <p class="d">2026-11-27</p>
+              <p>片单含两部冬至题材短篇，是系列首次在同一节气做双版本，创作者表示会用不同画风呈现同一场景。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news02/600/400" width="600" height="400" loading="lazy" alt="兔子形态第9集上线的资讯配图">
+            <div>
+              <h3>兔子形态第 9 集上线，首次双主角同框无对白</h3>
+              <p class="d">2026-12-03</p>
+              <p>本集全长 4 分 12 秒，制作方称是系列里分镜修改次数最多的一集，前后共调整九版。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news03/600/400" width="600" height="400" loading="lazy" alt="双兔对话配音征集的资讯配图">
+            <div>
+              <h3>双兔对话第 7 集开放社区配音试音</h3>
+              <p class="d">2026-11-24</p>
+              <p>两只兔子各开放一个试音位，提交片段需包含指定台词，评选标准公开为音色贴合度与台词节奏两项。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news04/600/400" width="600" height="400" loading="lazy" alt="萝卜摊设定集公开的资讯配图">
+            <div>
+              <h3>萝卜摊早市场景设定集公开 20 页手稿</h3>
+              <p class="d">2026-11-22</p>
+              <p>含摊位布局、招牌文字与配色方案，作者说明招牌内容参考了真实市集用词，未使用虚构文字。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news05/600/400" width="600" height="400" loading="lazy" alt="练枪翻车高清重投的资讯配图">
+            <div>
+              <h3>练枪翻车第 11 集高清版重投，修正掉帧问题</h3>
+              <p class="d">2026-11-28</p>
+              <p>原版第 40 秒存在明显卡顿，重制版同时调整了该段音效层次，评论区普遍认为观感提升明显。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yunying-news06/600/400" width="600" height="400" loading="lazy" alt="节气短篇大雪制作过程的资讯配图">
+            <div>
+              <h3>大雪篇放出背景绘制过程，雪地反光分四层</h3>
+              <p class="d">2026-12-02</p>
+              <p>作者拆解了灯笼光在雪面上的四层处理方式，是目前系列里公开过程最细的一支短片。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="panel" id="related">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>延伸方向</h2></div>
+          <span class="meta">顺着这些方向继续找</span>
+        </div>
+        <div class="rel">
+          <a href="#featured">无对白分镜短片</a>
+          <a href="#featured">长枪招式改编合集</a>
+          <a href="#featured">手绘雪景背景</a>
+          <a href="#featured">社区征集配音作品</a>
+          <a href="#featured">早市场景设定稿</a>
+          <a href="#featured">冬至题材双版本</a>
+          <a href="#featured">三分种以内段子式短片</a>
+          <a href="#featured">原作梗密集的喜剧</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="panel" id="rank">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>热度榜单</h2></div>
+          <span class="meta">近 30 天播放与讨论综合</span>
+        </div>
+        <ol class="rank">
+          <li><span class="nm"><b>萝卜摊前的一百种抢法</b><span>街市日常 · 竹间小队</span></span><span class="heat">98</span></li>
+          <li><span class="nm"><b>大雪·灯笼与两只耳朵</b><span>节气短篇 · 青檐</span></span><span class="heat">96</span></li>
+          <li><span class="nm"><b>长枪三十六式·兔兔版</b><span>练枪翻车 · 阿箬</span></span><span class="heat">94</span></li>
+          <li><span class="nm"><b>今天谁去巡街</b><span>双兔对话 · 半月工作室</span></span><span class="heat">91</span></li>
+          <li><span class="nm"><b>屋顶对练·晾衣杆篇</b><span>练枪翻车 · 竹间小队</span></span><span class="heat">89</span></li>
+          <li><span class="nm"><b>早点铺的第七个包子</b><span>街市日常 · 米团</span></span><span class="heat">87</span></li>
+        </ol>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section class="panel" id="timeline">
+        <div class="panel-head">
+          <div class="ttl"><h2><span class="bar"></span>企划时间线</h2></div>
+          <span class="meta">从首集到冬季档</span>
+        </div>
+        <ul class="tl">
+          <li><time>2024 · 秋</time><b>首集「早点铺的第七个包子」发布</b><p>确立两只兔子、一个莽一个稳的基本设定，单集三分出头。</p></li>
+          <li><time>2025 · 春</time><b>练枪翻车支线上线</b><p>招式改编成为固定栏目，兵器替换成晾衣杆、萝卜等日常物品。</p></li>
+          <li><time>2025 · 冬</time><b>首支节气短篇「小雪」</b><p>节奏放慢、台词减少，确立节气篇的独立画风。</p></li>
+          <li><time>2026 · 夏</time><b>双兔对话第 1 集，配音成为看点</b><p>纯对白形式出现，社区开始按配音阵容追更。</p></li>
+          <li><time>2026 · 秋</time><b>萝卜摊设定集公开</b><p>二十页早市场景手稿，成为后续创作者的重要参考。</p></li>
+          <li><time>2026 · 冬</time><b>冬季档 6 部定档，第 9 集上线</b><p>首次双主角同框无对白，系列进入稳定更新期。</p></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="col-side" aria-label="辅助信息">
+      <section class="side-card">
+        <h2>本周热度</h2>
+        <ol class="mini-rank">
+          <li><span><b>萝卜摊前的一百种抢法</b><span class="s">街市日常 · 9.2</span></span></li>
+          <li><span><b>大雪·灯笼与两只耳朵</b><span class="s">节气短篇 · 9.4</span></span></li>
+          <li><span><b>长枪三十六式·兔兔版</b><span class="s">练枪翻车 · 8.9</span></span></li>
+          <li><span><b>今天谁去巡街</b><span class="s">双兔对话 · 9.0</span></span></li>
+          <li><span><b>屋顶对练·晾衣杆篇</b><span class="s">练枪翻车 · 8.8</span></span></li>
+        </ol>
+      </section>
+
+      <section class="side-card">
+        <h2>更新动态</h2>
+        <ul class="updates">
+          <li><time>12-03</time><b>兔子形态第 9 集</b>双主角同框无对白</li>
+          <li><time>12-02</time><b>大雪篇过程稿</b>雪地反光四层处理</li>
+          <li><time>12-01</time><b>创作者访谈 04</b>竹间小队谈分镜</li>
+          <li><time>11-28</time><b>练枪翻车高清重投</b>修正 40 秒掉帧</li>
+          <li><time>11-27</time><b>冬季档片单</b>6 部定档 12 月至 1 月</li>
+        </ul>
+      </section>
+
+      <section class="side-card side-note">
+        <h2>追更提示</h2>
+        <p>主线两到三周一集，节气短篇跟着节气走。冬季档集中在 12 月至 1 月，建议按档期一次补完，比等单集更连贯。</p>
+        <a class="btn btn-primary" href="#feed">看全部分集动态</a>
+      </section>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <div class="f-brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="presentation">
+            <ellipse cx="14" cy="11" rx="4.2" ry="8.4" fill="none" stroke="#ffd9a8" stroke-width="1.6" transform="rotate(-14 14 11)"/>
+            <ellipse cx="26" cy="11" rx="4.2" ry="8.4" fill="none" stroke="#ffd9a8" stroke-width="1.6" transform="rotate(14 26 11)"/>
+            <circle cx="20" cy="25" r="10.5" fill="none" stroke="#ffd9a8" stroke-width="1.6"/>
+            <circle cx="16.2" cy="23" r="1.5" fill="#ffd9a8"/>
+            <circle cx="23.8" cy="23" r="1.5" fill="#ffd9a8"/>
+          </svg>
+        </span>
+        <strong>吃云缨的两个大兔子</strong>
+      </div>
+      <p>围绕游戏角色云缨展开的兔子形态二创短片整理站，按类型、集数与创作者横向比较，方便判断哪一集值得先看。</p>
+      <p>内容为社区创作者公开作品的条目整理，角色相关权利归原权利方所有。</p>
+    </div>
+    <div>
+      <h3>内容板块</h3>
+      <ul>
+        <li><a href="#featured">精选短片</a></li>
+        <li><a href="#feed">分集更新</a></li>
+        <li><a href="#category">分类筛选</a></li>
+        <li><a href="#deep">深度解析</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>观看帮助</h3>
+      <ul>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comments">社区评价</a></li>
+        <li><a href="#rank">热度榜单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>动态与延伸</h3>
+      <ul>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#related">延伸方向</a></li>
+        <li><a href="#timeline">企划时间线</a></li>
+        <li><a href="#overview">企划概览</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 吃云缨的两个大兔子 · 二创短片条目整理</span>
+    <span>评分、热度与评论为社区示例数据，分集进度以创作者公开发布为准。</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+  var catResult = document.getElementById('catResult');
+
+  function runSearch(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = !kw || text.indexOf(kw) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    if(catResult){
+      catResult.hidden = hit !== 0;
+      catResult.textContent = '没有找到包含「' + (q.value || '').trim() + '」的短片，换个关键词试试，比如类型名或创作者名。';
+    }
+  }
+  if(q){
+    q.addEventListener('input', runSearch);
+    q.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+  }
+  if(qbtn){ qbtn.addEventListener('click', runSearch); }
+
+  var toFeatured = document.getElementById('toFeatured');
+  if(toFeatured){
+    toFeatured.addEventListener('click', function(){
+      var t = document.getElementById('featured');
+      if(t){ t.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  }
+
+  var fBtns = Array.prototype.slice.call(document.querySelectorAll('.filters button'));
+  fBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fBtns.forEach(function(b){ b.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      var f = btn.getAttribute('data-f');
+      var hit = 0;
+      cards.forEach(function(c){
+        var badge = c.querySelector('.badge');
+        var txt = c.textContent;
+        var ok = (f === 'all') || (badge && badge.textContent === f) || (f === '分镜手稿' && txt.indexOf('分镜') !== -1);
+        c.style.display = ok ? '' : 'none';
+        if(ok) hit++;
+      });
+      if(catResult){
+        catResult.hidden = hit !== 0;
+        catResult.textContent = '没有匹配该类型的短片，试试「全部」或其他类型。';
+      }
+    });
+  });
+})();
+</script>
+</body>
+  </html>
